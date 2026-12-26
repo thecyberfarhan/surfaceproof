@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surfaceproof"
+version = "0.1.0"
+description = "Confirm, not just list, an Android APK's exploitable surface: exported components, deep links and WebView bridges, proven by firing real intents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Farhan Hussain" }]
+keywords = ["android", "mobile-security", "apk", "exported-components", "deep-links",
+            "webview", "adb", "intent", "masvs", "mastg", "sarif", "pentest", "appsec"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+surfaceproof = "surfaceproof.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Source = "https://github.com/thecyberfarhan/surfaceproof"
+
+[tool.setuptools]
+packages = ["surfaceproof"]
